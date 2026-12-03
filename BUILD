@@ -1,6 +1,6 @@
+load("@rules_python//python:py_exec_tools_toolchain.bzl", "py_exec_tools_toolchain")
 load("@rules_python//python:py_runtime.bzl", "py_runtime")
 load("@rules_python//python:py_runtime_pair.bzl", "py_runtime_pair")
-load("@rules_python//python:py_exec_tools_toolchain.bzl", "py_exec_tools_toolchain")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -33,9 +33,9 @@ toolchain(
 
 toolchain(
     name = "exec_tools_toolchain",
+    exec_compatible_with = ["@platforms//os:linux"],
     toolchain = ":exec_tools_toolchain_impl",
     toolchain_type = "@rules_python//python:exec_tools_toolchain_type",
-    exec_compatible_with = ["@platforms//os:linux"],
 )
 
 filegroup(
@@ -60,6 +60,7 @@ filegroup(
             "lib/python3.13/unittest/**",
             "lib/python3.13/config/**",
             "lib/python3.13/distutils/**",
+            "lib/python3.13/ensurepip/**",
             "lib/python3.13/idlelib/**",
             "lib/python3.13/lib2to3/**",
             "lib/python3.13/plat-linux2/**",
@@ -68,16 +69,15 @@ filegroup(
             "lib/python3.13/email/test/**",
             "lib/python3.13/lib-tk/test/**",
             "lib/python3.13/sqlite3/test/**",
+            "lib/python3.13/site-packages/pip/**",
+            "lib/python3.13/site-packages/pip-*/**",
+            "lib/python3.13/site-packages/pip*",
             "lib/python3.13/site-packages/setuptools/gui-64.exe",
             "lib/python3.13/site-packages/setuptools/gui.exe",
             "lib/python3.13/site-packages/setuptools/cli.exe",
             "lib/python3.13/site-packages/setuptools/cli-64.exe",
             "lib/python3.13/site-packages/setuptools/cli-32.exe",
             "lib/python3.13/site-packages/setuptools/gui-32.exe",
-            "lib/python3.13/site-packages/pip/_vendor/distlib/w64.exe",
-            "lib/python3.13/site-packages/pip/_vendor/distlib/t64.exe",
-            "lib/python3.13/site-packages/pip/_vendor/distlib/t32.exe",
-            "lib/python3.13/site-packages/pip/_vendor/distlib/w32.exe",
         ],
     ),
 )
