@@ -2,7 +2,7 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-12-03T18:27:00Z",
+    "created": "2026-12-03T23:42:00Z",
     "creators": [
       "Organization: Google LLC"
     ]
@@ -19,7 +19,7 @@
   "packages": [
     {
       "SPDXID": "SPDXRef-FORK-GITHUB-python-cpython",
-      "comment": "Built from Android's external/python/cpython3 fork of upstream CPython v3.13.11. Google is not the original author.",
+      "comment": "Built from Android's external/python/cpython3 fork of upstream CPython v3.13.18. Google is not the original author.",
       "copyrightText": "NOASSERTION",
       "downloadLocation": "https://android.googlesource.com/platform/external/python/cpython3",
       "filesAnalyzed": false,
@@ -28,17 +28,17 @@
       "name": "Fork of The Python programming language",
       "originator": "Organization: Python Software Foundation",
       "supplier": "Organization: Google LLC",
-      "versionInfo": "3.13.11"
+      "versionInfo": "3.13.18"
     },
     {
       "SPDXID": "SPDXRef-SOURCE-GITHUB-python-cpython",
       "comment": "This component was freely obtained by Google. Google is not the original author.",
       "copyrightText": "NOASSERTION",
-      "downloadLocation": "git+https://github.com/python/cpython@v3.13.11",
+      "downloadLocation": "git+https://github.com/python/cpython@v3.13.18",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/python/cpython@v3.13.11",
+          "referenceLocator": "pkg:github/python/cpython@v3.13.18",
           "referenceType": "purl"
         }
       ],
@@ -47,11 +47,11 @@
       "licenseDeclared": "LicenseRef-SPDXRef-SOURCE-GITHUB-python-cpython",
       "name": "The Python programming language",
       "supplier": "Organization: Python Software Foundation",
-      "versionInfo": "3.13.11"
+      "versionInfo": "3.13.18"
     },
     {
       "SPDXID": "SPDXRef-PREBUILT-GITHUB-python-cpython",
-      "comment": "Linux x86_64 (glibc) prebuilt extracted from Android clang prebuilt ab/16418862 (clang-r614150, CPython 3.13.11; upstream prebuilts/python/linux-x86 revision d5e90ec730287409fe3a9863be6f7bb51b6eeac1). Dynamically links host libz.so.1, libbz2.so.1, and libncursesw.so.6; _ssl, _sqlite3, and _lzma are not built.",
+      "comment": "Linux x86_64 (glibc) prebuilt extracted from Android clang prebuilt ab/17033917 (clang-r639965, CPython 3.13.18). Dynamically links host libz.so.1, libbz2.so.1, and libncursesw.so.6; _ssl, _sqlite3, and _lzma are not built.",
       "copyrightText": "NOASSERTION",
       "downloadLocation": "NONE",
       "filesAnalyzed": false,
@@ -60,7 +60,7 @@
       "name": "The Python programming language",
       "originator": "Organization: Python Software Foundation",
       "supplier": "Organization: Google LLC",
-      "versionInfo": "3.13.11"
+      "versionInfo": "3.13.18"
     },
     {
       "SPDXID": "SPDXRef-BUNDLED-libexpat",
@@ -71,11 +71,11 @@
       "licenseDeclared": "MIT",
       "name": "Expat XML parser",
       "supplier": "NOASSERTION",
-      "versionInfo": "2.7.3",
+      "versionInfo": "2.9.0",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:generic/libexpat@2.7.3",
+          "referenceLocator": "pkg:generic/libexpat@2.9.0",
           "referenceType": "purl"
         }
       ],
@@ -121,15 +121,15 @@
       "licenseDeclared": "MIT",
       "name": "pip",
       "supplier": "NOASSERTION",
-      "versionInfo": "25.3",
+      "versionInfo": "26.2.2",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:pypi/pip@25.3",
+          "referenceLocator": "pkg:pypi/pip@26.2.2",
           "referenceType": "purl"
         }
       ],
-      "comment": "Present in prebuilt repository (lib/python3.13/site-packages/pip and lib/python3.13/ensurepip/_bundled/pip-25.3-py3-none-any.whl); excluded from //prebuilts/python/linux-x86:linux-x86-bundle shipped in Android Studio."
+      "comment": "Present in prebuilt repository (lib/python3.13/site-packages/pip and lib/python3.13/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl); excluded from //prebuilts/python/linux-x86:linux-x86-bundle shipped in Android Studio."
     }
   ],
   "relationships": [
